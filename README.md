@@ -4,7 +4,7 @@
 
 Aura is a social ranking game that turns everyday moments into a measurable reputation. The player describes something they did, and an AI judge evaluates the situation, the people around them, their reaction, and what happened afterwards. The result can raise the player aura, destroy it, and move the rank on the leaderboard.
 
-[Aura Main Page](demo/demo.png)
+![Aura Main Page](demo/demo.png)
 
 ## What Aura Does
 
